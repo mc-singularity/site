@@ -1,6 +1,24 @@
 {
   "media": [
     {
+      "title": "Маньяк на минималках",
+      "author": "CloverS_Kid",
+      "platform": "twitch",
+      "type": "stream",
+      "url": "https://www.twitch.tv/videos/2947919428",
+      "thumbnail": "https://vod-secure.twitch.tv/_404/404_processing_1280x720.png",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "(OVERCHESS)ЭтОт ОбЫчНыЙ пАрЕнЬ нАчИнАеТ сВоЙ пУтЬ с Е4",
+      "author": "CloverS_Kid",
+      "platform": "twitch",
+      "type": "stream",
+      "url": "https://www.twitch.tv/cloverskid",
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cloverskid-1280x720.jpg",
+      "date": "2026-12-03"
+    },
+    {
       "title": "КРЫСЫ ПРОТИВ ЖАБ | Tails Of Iron #1",
       "author": "CloverS_Kid",
       "platform": "youtube",
